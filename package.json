@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "Avelo Health - Digital Entry Diary",
+  "author": "Mohd Sohyal <ansarisohyal@gmail.com>",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
